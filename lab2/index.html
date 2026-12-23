@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Library Registration Form</h1>
+
+    <form id="libraryForm">
+
+        <label>Full Name:</label>
+        <input type="text" id="name" required>
+
+        <label>Email:</label>
+        <input type="email" id="email" required>
+
+        <label>Password:</label>
+        <input type="password" id="password" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" id="phone" required>
+
+        <label>Date of Birth:</label>
+        <input type="date" id="dob">
+
+        <label>Age:</label>
+        <input type="number" id="age">
+
+        <label>Gender:</label>
+        <div class="options">
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+        </div>
+
+        <label>Membership Type:</label>
+        <select id="membership">
+            <option>Regular</option>
+            <option>Premium</option>
+            <option>Student</option>
+        </select>
+
+        <label>Favorite Book Genres:</label>
+        <div class="options">
+            <input type="checkbox" name="genre" value="Fiction"> Fiction
+            <input type="checkbox" name="genre" value="Science"> Science
+            <input type="checkbox" name="genre" value="History"> History
+            <input type="checkbox" name="genre" value="Technology"> Technology
+        </div>
+
+        <label>Upload Profile Picture:</label>
+        <input type="file" id="picture">
+
+        <label>Favorite Reading Color:</label>
+        <input type="color" id="color">
+
+        <label>Preferred Reading Time:</label>
+        <input type="time" id="readingTime">
+
+        <label>Membership Start Date:</label>
+        <input type="datetime-local" id="startDate">
+
+        <label>Website:</label>
+        <input type="url" id="website">
+
+        <label>Additional Information:</label>
+        <textarea id="info" rows="3"></textarea>
+
+        <div class="options">
+            <input type="checkbox" id="terms" required>
+            I agree to the terms and conditions.
+        </div>
+
+        <button type="submit">Register</button>
+        <button type="reset" class="reset">Reset</button>
+
+    </form>
+
+    <h2>Registered Members</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Membership</th>
+                <th>Genres</th>
+                <th>Reading Time</th>
+            </tr>
+        </thead>
+
+        <tbody id="memberTable">
+
+            <tr>
+                <td>Ram Sharma</td>
+                <td>ram@gmail.com</td>
+                <td>9800000001</td>
+                <td>21</td>
+                <td>Male</td>
+                <td>Student</td>
+                <td>Fiction, Science</td>
+                <td>09:00</td>
+            </tr>
+
+            <tr>
+                <td>Sita Thapa</td>
+                <td>sita@gmail.com</td>
+                <td>9800000002</td>
+                <td>22</td>
+                <td>Female</td>
+                <td>Premium</td>
+                <td>History</td>
+                <td>10:30</td>
+            </tr>
+
+            <tr>
+                <td>Hari Karki</td>
+                <td>hari@gmail.com</td>
+                <td>9800000003</td>
+                <td>24</td>
+                <td>Male</td>
+                <td>Regular</td>
+                <td>Technology</td>
+                <td>14:00</td>
+            </tr>
+
+            <tr>
+                <td>Gita Bhandari</td>
+                <td>gita@gmail.com</td>
+                <td>9800000004</td>
+                <td>20</td>
+                <td>Female</td>
+                <td>Student</td>
+                <td>Fiction, History</td>
+                <td>16:30</td>
+            </tr>
+
+        </tbody>
+    </table>
+
+
+
+</body>
+</html>
